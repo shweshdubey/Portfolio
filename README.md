@@ -14,7 +14,7 @@ A cinematic portfolio built with **Three.js, WebGL, HTML, CSS, and JavaScript** 
 
 <br/><br/>
 
-<a href="https://github.com/shweshd">
+<a href="https://github.com/shweshdubey">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <a href="https://www.linkedin.com/in/shweshdubey/">
@@ -77,19 +77,19 @@ The 3D environment provides the visual experience while the portfolio content re
 
 | Project                                                                          | Description                                  |
 | -------------------------------------------------------------------------------- | -------------------------------------------- |
-| 🔐 [Password Manager](https://github.com/shweshd/Password-Manager)               | Generate, store and retrieve passwords       |
-| ⌨️ [WPM Typing Test](https://github.com/shweshd/WPM-Typing-Test)                 | Typing speed and accuracy tester             |
-| 🗺️ [Shortest Path Finder](https://github.com/shweshd/Shortest-Path-Finder)      | Maze pathfinding using graph-search concepts |
-| ▶️ [Python Media Downloader](https://github.com/shweshd/Python-Media-Downloader) | Video and audio downloader using `yt-dlp`    |
-| 🧠 [Python Quiz Game](https://github.com/shweshd/Quiz-Game)                      | Technology-focused command-line quiz         |
-| ⏰ [Alarm Clock](https://github.com/shweshd/Alarm-Clock)                          | Python alarm and countdown application       |
-| 🎰 [Slot Machine](https://github.com/shweshd/Slot-Machine)                       | Slot machine with betting and balance logic  |
-| 🎮 [More Python Projects](https://github.com/shweshd?tab=repositories)           | Games, utilities and beginner projects       |
+| 🔐 [Password Manager](https://github.com/shweshdubey/Password-Manager)               | Generate, store and retrieve passwords       |
+| ⌨️ [WPM Typing Test](https://github.com/shweshdubey/WPM-Typing-Test)                 | Typing speed and accuracy tester             |
+| 🗺️ [Shortest Path Finder](https://github.com/shweshdubey/Shortest-Path-Finder)      | Maze pathfinding using graph-search concepts |
+| ▶️ [Python Media Downloader](https://github.com/shweshdubey/Python-Media-Downloader) | Video and audio downloader using `yt-dlp`    |
+| 🧠 [Python Quiz Game](https://github.com/shweshdubey/Quiz-Game)                      | Technology-focused command-line quiz         |
+| ⏰ [Alarm Clock](https://github.com/shweshdubey/Alarm-Clock)                          | Python alarm and countdown application       |
+| 🎰 [Slot Machine](https://github.com/shweshdubey/Slot-Machine)                       | Slot machine with betting and balance logic  |
+| 🎮 [More Python Projects](https://github.com/shweshdubey?tab=repositories)           | Games, utilities and beginner projects       |
 
 ### 🌐 Web
 
-* 🏢 [RiskCube Institute Website](https://github.com/shweshd/RiskCube-Institute-Official-Website) · [Live Demo](https://shweshd.github.io/RiskCube-Institute-Official-Website/)
-* ▶️ [YouTube Clone](https://github.com/shweshd/YouTube-Clone) · [Live Demo](https://shweshd.github.io/YouTube-Clone/)
+* 🏢 [RiskCube Institute Website](https://github.com/shweshdubey/RiskCube-Institute-Official-Website) · [Live Demo](https://shweshdubey.github.io/RiskCube-Institute-Official-Website/)
+* ▶️ [YouTube Clone](https://github.com/shweshdubey/YouTube-Clone) · [Live Demo](https://shweshdubey.github.io/YouTube-Clone/)
 
 ---
 
