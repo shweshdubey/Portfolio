@@ -8,7 +8,7 @@ A cinematic portfolio built with **Three.js, WebGL, HTML, CSS, and JavaScript** 
 
 <br/>
 
-<a href="https://shweshd.github.io/Portfolio/">
+<a href="https://shweshdubey.github.io/Portfolio/">
 <img src="https://img.shields.io/badge/🚀_VISIT_PORTFOLIO-00d9ff?style=for-the-badge&labelColor=00111f" />
 </a>
 
