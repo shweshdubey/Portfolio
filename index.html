@@ -19,16 +19,17 @@
   >
 
   <meta name="author" content="Shwesh Dubey">
-
   <meta name="theme-color" content="#050607">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Shwesh Dubey — Developer Journey">
+
   <meta
     property="og:description"
     content="Interactive 3D developer portfolio showcasing my skills, learning journey, and projects."
   >
+
   <meta
     property="og:image"
     content="assets/shwesh-blue-img-square.webp"
@@ -37,10 +38,12 @@
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Shwesh Dubey — Developer Journey">
+
   <meta
     name="twitter:description"
     content="Interactive 3D developer portfolio showcasing my skills, learning journey, and projects."
   >
+
   <meta
     name="twitter:image"
     content="assets/shwesh-blue-img-square.webp"
@@ -52,8 +55,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" 
-  rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap"
+    rel="stylesheet"
+  >
 
   <!-- Stylesheet -->
   <link rel="stylesheet" href="style.css">
@@ -63,34 +68,24 @@
 
   <!-- =========================================================
        CUSTOM CURSOR
-       ========================================================= -->
+  ========================================================= -->
 
-  <div
-    class="cursor-dot"
-    aria-hidden="true"
-  ></div>
-
-  <div
-    class="cursor-ring"
-    aria-hidden="true"
-  ></div>
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"></div>
 
 
   <!-- =========================================================
        ACCESSIBILITY
-       ========================================================= -->
+  ========================================================= -->
 
-  <a
-    class="skip-link"
-    href="#main-content"
-  >
+  <a class="skip-link" href="#main-content">
     Skip to content
   </a>
 
 
   <!-- =========================================================
        LOADING SCREEN
-       ========================================================= -->
+  ========================================================= -->
 
   <div
     id="loader"
@@ -138,7 +133,7 @@
 
   <!-- =========================================================
        3D SCENE
-       ========================================================= -->
+  ========================================================= -->
 
   <div
     id="scene-container"
@@ -154,7 +149,7 @@
 
   <!-- =========================================================
        HEADER / NAVIGATION
-       ========================================================= -->
+  ========================================================= -->
 
   <header class="chrome">
 
@@ -204,14 +199,14 @@
         </li>
 
         <li>
-     <a
-        href="#projects"
-        data-target="3"
-        class="nav-link"
-       >
-         Projects
-        </a>
-      </li>
+          <a
+            href="#projects"
+            data-target="3"
+            class="nav-link"
+          >
+            Projects
+          </a>
+        </li>
 
         <li>
           <a
@@ -245,7 +240,7 @@
 
   <!-- =========================================================
        SCROLL PROGRESS
-       ========================================================= -->
+  ========================================================= -->
 
   <div
     class="progress-rail"
@@ -268,7 +263,7 @@
 
   <!-- =========================================================
        MAIN CONTENT
-       ========================================================= -->
+  ========================================================= -->
 
   <main id="main-content">
 
@@ -278,207 +273,227 @@
     >
 
 
-<!-- =========================================================
-     HOME
-========================================================= -->
-<section
-  class="stop"
-  id="home"
-  data-index="0"
-  aria-labelledby="home-title"
->
-  <div class="stop-content stop-content--home">
-
-    <!-- =====================================================
-         PROFILE / PHOTO AREA — 30%
-    ====================================================== -->
-    <div class="home-profile">
-
-      <!-- Rotating ring belongs to the profile container -->
-      <div
-        class="profile-ring"
-        aria-hidden="true"
-      ></div>
-
-      <!-- Profile image -->
-      <img
-        src="assets/shwesh-blue-img-square.webp"
-        class="profile"
-        alt="Portrait of Shwesh Dubey"
-        width="500"
-        height="500"
-        fetchpriority="high"
-        decoding="async"
-      >
-
-      <!-- Profile glow -->
-      <div
-        class="profile-glow"
-        aria-hidden="true"
-      ></div>
-
-    </div>
-
-
-    <!-- =====================================================
-         TEXT / CONTENT AREA — 70%
-    ====================================================== -->
-    <div class="home-text">
-
-      <p
-        class="eyebrow-line"
-        aria-hidden="true"
-      >
-        SCROLL TO EXPLORE
-      </p>
-
-      <h1
-        class="hero-name"
-        id="home-title"
-      >
-        <span
-          class="glitch"
-          data-text="SHWESH DUBEY"
-        >
-          SHWESH DUBEY
-        </span>
-      </h1>
-
-      <p
-        class="hero-role"
-        aria-live="off"
-      >
-        <span id="typewriter-target"></span>
-        <span
-          class="caret"
-          aria-hidden="true"
-        >|</span>
-      </p>
-
-      <div class="hero-actions">
-
-    <a
-        href="#contact"
-        data-target="4"
-        class="btn btn-primary nav-jump"
-    >
-        Connect with Me
-    </a>
-
-    <a
-        href="#projects"
-        data-target="3"
-        class="btn btn-ghost nav-jump"
-    >
-        View Projects
-    </a>
-
-</div>
-
-    </div>
-
-  </div>
-</section>
-
-
-<!-- =====================================================
-     02 — ABOUT + EDUCATION
-     ===================================================== -->
-<section
-  class="stop"
-  id="about"
-  data-index="1"
-  aria-labelledby="about-title"
->
-  <div class="stop-content stop-content--about">
-    <div class="about-layout">
-
-      <!-- ABOUT — 70% -->
-      <div class="about-info">
-        <div class="about-info-heading">
-          <span class="about-info-line"></span>
-          <p class="about-info-label">About</p>
-          <span class="about-info-line"></span>
-        </div>
-
-        <h2 class="panel-title" id="about-title">About Me</h2>
-
-        <div class="reveal-lines" id="about-lines">
-          <p class="reveal-line">
-            I am a BCA student focused on building strong foundations
-            in programming, software development, and computer science.
-          </p>
-
-          <p class="reveal-line">
-            I believe in learning by understanding concepts deeply
-            and applying them through practical projects.
-          </p>
-
-          <p class="reveal-line">
-            Currently, I am focused on Python development while
-            strengthening my knowledge of data structures and algorithms,
-            backend development, databases, Linux, and software
-            engineering fundamentals.
-          </p>
-
-          <p class="reveal-line">
-            My long-term goal is to build scalable backend systems
-            and develop expertise in Artificial Intelligence and
-            modern software architecture.
-          </p>
-        </div>
-      </div>
-
-      <!-- EDUCATION — 30% -->
-      <div class="about-education">
-        <div class="education-heading">
-          <span class="education-line"></span>
-          <p class="about-education-label">Education</p>
-          <span class="education-line"></span>
-        </div>
-
-        <article class="education-card">
-          <div class="education-card-top">
-            <span class="education-index">01</span>
-            <span class="education-status">CURRENT</span>
-          </div>
-
-          <div class="education-icon" aria-hidden="true">
-            &lt;/&gt;
-          </div>
-
-          <p class="education-degree">
-            Bachelor of Computer Applications
-          </p>
-
-          <p class="education-code">BCA</p>
-
-          <div class="education-divider"></div>
-
-          <div class="education-meta">
-            <div>
-              <span class="education-meta-label">PROGRAM</span>
-              <span class="education-meta-value">
-                Computer Applications
-              </span>
-            </div>
-
-            <div>
-              <span class="education-meta-label">DURATION</span>
-              <span class="education-meta-value">
-                2025 — 2028
-              </span>
-            </div>
-          </div>
-        </article>
-      </div>
-
-    </div>
-  </div>
-</section>
       <!-- =====================================================
-           04 — SKILLS
-           ===================================================== -->
+           HOME
+      ====================================================== -->
+
+      <section
+        class="stop"
+        id="home"
+        data-index="0"
+        aria-labelledby="home-title"
+      >
+
+        <div class="stop-content stop-content--home">
+
+          <!-- PROFILE / PHOTO AREA -->
+
+          <div class="home-profile">
+
+            <div
+              class="profile-ring"
+              aria-hidden="true"
+            ></div>
+
+            <img
+              src="assets/shwesh-blue-img-square.webp"
+              class="profile"
+              alt="Portrait of Shwesh Dubey"
+              width="500"
+              height="500"
+              fetchpriority="high"
+              decoding="async"
+            >
+
+            <div
+              class="profile-glow"
+              aria-hidden="true"
+            ></div>
+
+          </div>
+
+
+          <!-- TEXT / CONTENT AREA -->
+
+          <div class="home-text">
+
+            <p
+              class="eyebrow-line"
+              aria-hidden="true"
+            >
+              SCROLL TO EXPLORE
+            </p>
+
+            <h1
+              class="hero-name"
+              id="home-title"
+            >
+              <span
+                class="glitch"
+                data-text="SHWESH DUBEY"
+              >
+                SHWESH DUBEY
+              </span>
+            </h1>
+
+            <p
+              class="hero-role"
+              aria-live="off"
+            >
+              <span id="typewriter-target"></span>
+              <span
+                class="caret"
+                aria-hidden="true"
+              >|</span>
+            </p>
+
+            <div class="hero-actions">
+
+              <a
+                href="#contact"
+                data-target="4"
+                class="btn btn-primary nav-jump"
+              >
+                Connect with Me
+              </a>
+
+              <a
+                href="#projects"
+                data-target="3"
+                class="btn btn-ghost nav-jump"
+              >
+                View Projects
+              </a>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           ABOUT + EDUCATION
+      ====================================================== -->
+
+      <section
+        class="stop"
+        id="about"
+        data-index="1"
+        aria-labelledby="about-title"
+      >
+
+        <div class="stop-content stop-content--about">
+
+          <div class="about-layout">
+
+            <!-- ABOUT -->
+
+            <div class="about-info">
+
+              <div class="about-info-heading">
+                <span class="about-info-line"></span>
+                <p class="about-info-label">About</p>
+                <span class="about-info-line"></span>
+              </div>
+
+              <h2 class="panel-title" id="about-title">
+                About Me
+              </h2>
+
+              <div class="reveal-lines" id="about-lines">
+
+                <p class="reveal-line">
+                  I am a BCA student focused on building strong foundations
+                  in programming, software development, and computer science.
+                </p>
+
+                <p class="reveal-line">
+                  I believe in learning by understanding concepts deeply
+                  and applying them through practical projects.
+                </p>
+
+                <p class="reveal-line">
+                  Currently, I am focused on Python development while
+                  strengthening my knowledge of data structures and algorithms,
+                  backend development, databases, Linux, and software
+                  engineering fundamentals.
+                </p>
+
+                <p class="reveal-line">
+                  My long-term goal is to build scalable backend systems
+                  and develop expertise in Artificial Intelligence and
+                  modern software architecture.
+                </p>
+
+              </div>
+
+            </div>
+
+
+            <!-- EDUCATION -->
+
+            <div class="about-education">
+
+              <div class="education-heading">
+                <span class="education-line"></span>
+                <p class="about-education-label">Education</p>
+                <span class="education-line"></span>
+              </div>
+
+              <article class="education-card">
+
+                <div class="education-card-top">
+                  <span class="education-index">01</span>
+                  <span class="education-status">CURRENT</span>
+                </div>
+
+                <div class="education-icon" aria-hidden="true">
+                  &lt;/&gt;
+                </div>
+
+                <p class="education-degree">
+                  Bachelor of Computer Applications
+                </p>
+
+                <p class="education-code">BCA</p>
+
+                <div class="education-divider"></div>
+
+                <div class="education-meta">
+
+                  <div>
+                    <span class="education-meta-label">PROGRAM</span>
+                    <span class="education-meta-value">
+                      Computer Applications
+                    </span>
+                  </div>
+
+                  <div>
+                    <span class="education-meta-label">DURATION</span>
+                    <span class="education-meta-value">
+                      2025 — 2028
+                    </span>
+                  </div>
+
+                </div>
+
+              </article>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </section>
+
+
+      <!-- =====================================================
+           SKILLS
+      ====================================================== -->
 
       <section
         class="stop"
@@ -539,8 +554,8 @@
 
 
       <!-- =====================================================
-           05 — PROJECTS
-           ===================================================== -->
+           PROJECTS
+      ====================================================== -->
 
       <section
         class="stop"
@@ -562,7 +577,6 @@
             Projects
           </h2>
 
-
           <ul
             class="project-grid"
             id="project-grid"
@@ -576,8 +590,8 @@
 
 
       <!-- =====================================================
-           06 — CONTACT
-           ===================================================== -->
+           CONTACT
+      ====================================================== -->
 
       <section
         class="stop"
@@ -604,7 +618,11 @@
           </p>
 
 
+          <!-- CONTACT INFORMATION -->
+
           <dl class="contact-list">
+
+            <!-- EMAIL -->
 
             <div class="contact-row">
 
@@ -619,22 +637,45 @@
             </div>
 
 
+            <!-- X / TWITTER -->
+
             <div class="contact-row">
 
-              <dt>LinkedIn</dt>
+              <dt>X (Twitter)</dt>
 
               <dd>
                 <a
-                  href="https://www.linkedin.com/in/shweshdubey"
+                  href="https://x.com/Imshwesh"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  linkedin.com/in/shweshdubey
+                  x.com/Imshwesh
                 </a>
               </dd>
 
             </div>
 
+
+            <!-- INSTAGRAM -->
+
+            <div class="contact-row">
+
+              <dt>Instagram</dt>
+
+              <dd>
+                <a
+                  href="https://www.instagram.com/shweshhh__/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  instagram.com/shweshhh__
+                </a>
+              </dd>
+
+            </div>
+
+
+            <!-- GITHUB -->
 
             <div class="contact-row">
 
@@ -642,16 +683,18 @@
 
               <dd>
                 <a
-                  href="https://github.com/shweshd"
+                  href="https://github.com/shweshdubey"
                   target="_blank"
                   rel="noopener noreferrer"
                 >
-                  github.com/shweshd
+                  github.com/shweshdubey
                 </a>
               </dd>
 
             </div>
 
+
+            <!-- LOCATION -->
 
             <div class="contact-row">
 
@@ -666,7 +709,11 @@
           </dl>
 
 
+          <!-- SOCIAL BUTTONS -->
+
           <div class="hero-actions">
+
+            <!-- EMAIL BUTTON -->
 
             <a
               href="mailto:shweshd@gmail.com"
@@ -675,8 +722,35 @@
               Send Message
             </a>
 
+
+            <!-- X BUTTON -->
+
             <a
-              href="https://github.com/shweshd"
+              href="https://x.com/Imshwesh"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              X (Twitter)
+            </a>
+
+
+            <!-- INSTAGRAM BUTTON -->
+
+            <a
+              href="https://www.instagram.com/shweshhh__/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-ghost"
+            >
+              Instagram
+            </a>
+
+
+            <!-- GITHUB BUTTON -->
+
+            <a
+              href="https://github.com/shweshdubey"
               target="_blank"
               rel="noopener noreferrer"
               class="btn btn-ghost"
@@ -684,17 +758,10 @@
               GitHub
             </a>
 
-            <a
-              href="https://www.linkedin.com/in/shweshdubey"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-ghost"
-            >
-              LinkedIn
-            </a>
-
           </div>
 
+
+          <!-- DOWNLOAD CV -->
 
           <a
             href="assets/Shwesh-Dubey-Resume-WD.pdf"
@@ -715,7 +782,7 @@
 
   <!-- =========================================================
        PROJECT DETAILS MODAL
-       ========================================================= -->
+  ========================================================= -->
 
   <div
     class="modal-overlay"
@@ -794,7 +861,7 @@
 
   <!-- =========================================================
        THREE.JS IMPORT MAP
-       ========================================================= -->
+  ========================================================= -->
 
   <script type="importmap">
   {
@@ -807,7 +874,7 @@
 
   <!-- =========================================================
        MAIN JAVASCRIPT
-       ========================================================= -->
+  ========================================================= -->
 
   <script
     type="module"
